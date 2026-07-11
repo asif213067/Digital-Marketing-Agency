@@ -968,7 +968,18 @@ body{
 }
 .footer-wrapper .footer-credits a{
     color:var(--text-yellow);
-    text-decoration:none;
+    text-decoration: none;
     font-size: 16px;
     font-weight: 600;
+}
+
+.footer-social-media-icon i {
+    padding: 7px;
+    border: 1px solid #fff;
+    border-radius: 40%;
+}
+
+.footer-social-media-icon i:hover {
+    border: 1px solid orangered;
+    color: orange;
 }
